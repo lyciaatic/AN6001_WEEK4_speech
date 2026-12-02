@@ -3,7 +3,7 @@ import gradio as gr
 import os
 from groq import Groq
 
-from google.colab import userdata
+
 
 
 # Groq API
