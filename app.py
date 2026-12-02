@@ -1,4 +1,4 @@
-!pip install groq Gradio
+
 import gradio as gr
 import os
 from groq import Groq
